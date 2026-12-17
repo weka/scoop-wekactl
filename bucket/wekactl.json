@@ -1,17 +1,17 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.2",
   "description": "Command-line tool for managing WEKA clusters and filesystems",
   "homepage": "https://weka.io/",
   "license": "WEKA Binary Code License",
   "bin": "wekactl.exe",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/weka/scoop-wekactl/releases/download/v1.1.0/wekactl_1.1.0_windows_amd64.zip",
-      "hash": "6c9929634c92091492bd9bea5087678f401b468829863e9b0d26488302ebb9f6"
+      "url": "https://github.com/weka/scoop-wekactl/releases/download/v1.2.2/wekactl_1.2.2_windows_amd64.zip",
+      "hash": "fbf1a0edc5f2554e8edbd9f53230ec15a3031de12dc8c6dfe86495b53d344144"
     },
     "arm64": {
-      "url": "https://github.com/weka/scoop-wekactl/releases/download/v1.1.0/wekactl_1.1.0_windows_arm64.zip",
-      "hash": "8ec8cc90f05d1a381463191f7b8dc669196f2759981db97793cf4c19d64ca025"
+      "url": "https://github.com/weka/scoop-wekactl/releases/download/v1.2.2/wekactl_1.2.2_windows_arm64.zip",
+      "hash": "b4789eaed94d5b91607e7b0af5e316dc9539d50091d7e635760b8b49a6cf9d07"
     }
   }
 }
